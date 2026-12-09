@@ -1,0 +1,12 @@
+Données : 2010-01-04 -> 2026-12-09
+
+                                2010-2018 cagr%  2010-2018 dd%  2010-2018 ordres  2019-2026 cagr%  2019-2026 dd%  2019-2026 ordres  bat_les_2
+MSCI_World_conserve                        9.78          -22.2               1.0            14.22          -32.6               0.0      False
+rot_actions_12m_mensuel                    9.76          -40.5              39.0            19.10          -27.9              44.0      False
+rot_actions_12m_trim                       9.65          -38.0              25.0            16.57          -27.2              26.0      False
+rot_actions_6m_mensuel_marge5             10.17          -43.3              27.0            14.36          -26.5              20.0       True
+rot_actions_12m_mensuel_marge5            10.91          -44.0              23.0            18.18          -26.8              10.0       True
+dual_mom_12m_or                           10.24          -44.0              31.0            16.09          -28.6              16.0       True
+dual_mom_12m_oblig                        10.14          -44.0              31.0            16.06          -28.8              16.0       True
+world_vs_or_12m                            6.69          -22.1               7.0             9.38          -22.1              28.0      False
+faber_10m_world                            6.90          -17.6              21.0             8.61          -18.1              28.0      False
