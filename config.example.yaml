@@ -1,0 +1,26 @@
+# Copier en config.yaml puis ajuster.
+capital_eur: 1000
+strategy: dual_momentum          # trend_ma | dual_momentum | rsi2_mean_reversion
+
+# ETF UCITS cotés en euros (achetables depuis l'UE). Symboles Yahoo pour les données.
+universe:
+  - IWDA.AS   # iShares Core MSCI World (Euronext Amsterdam)
+  - EXSA.DE   # iShares STOXX Europe 600 (Xetra)
+  - IS3N.DE   # iShares Core MSCI EM IMI (Xetra)
+defensive: XEON.DE  # Xtrackers €STR (quasi-monétaire), refuge quand rien n'est haussier
+
+risk:
+  max_orders_per_week: 5
+  max_position_pct: 1.0          # part max du capital sur une seule ligne
+  daily_loss_stop_pct: 0.05      # coupe le bot si la valeur chute de 5 % en un jour
+  cash_buffer_eur: 20            # réserve pour les frais
+
+fees:                            # à vérifier sur la grille IBKR de ton compte
+  pct: 0.0005                    # 0,05 % du montant
+  min_eur: 3.0                   # minimum par ordre (hypothèse prudente, offre "fixe")
+
+broker:
+  host: 127.0.0.1
+  port: 7497                     # 7497 = TWS paper, 4002 = IB Gateway paper
+  client_id: 17
+  dry_run: true                  # true = aucun ordre envoyé, seulement journalisé
