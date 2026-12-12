@@ -1,0 +1,7 @@
+                             2010-2018 cagr%  2010-2018 dd%  2019-2026 cagr%  2019-2026 dd%  ordres/an  frais/an €  détention moy. jours
+CAC40_equipondere_conserve              12.6          -29.2             12.8          -39.5        NaN         NaN                   NaN
+MSCI_World_conserve                     10.3          -22.5             14.6          -33.6        NaN         NaN                   NaN
+1000€ 3 lignes frais réels             -37.8          -98.6              0.0            0.0       25.0        74.0                  28.0
+1000€ 2 lignes frais réels             -14.5          -76.2            -33.4          -96.3       30.0        91.0                   NaN
+100k€ 10 lignes frais réels              7.6          -27.0              7.9          -19.4      190.0      1846.0                   NaN
+100k€ 10 lignes sans frais               8.2          -25.8              8.2          -18.4      217.0         0.0                   NaN

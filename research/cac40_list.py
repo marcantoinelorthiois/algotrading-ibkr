@@ -1,0 +1,5 @@
+# Composition actuelle approximative du CAC 40 (symboles Yahoo). Attention au biais du survivant.
+CAC40 = ["AC.PA","AI.PA","AIR.PA","MT.AS","CS.PA","BNP.PA","EN.PA","CAP.PA","CA.PA","ACA.PA","BN.PA","DSY.PA",
+         "EDEN.PA","ENGI.PA","EL.PA","ERF.PA","RMS.PA","KER.PA","OR.PA","LR.PA","MC.PA","ML.PA","ORA.PA","RI.PA",
+         "PUB.PA","RNO.PA","SAF.PA","SGO.PA","SAN.PA","SU.PA","GLE.PA","STLAM.MI","STMPA.PA","TEP.PA","HO.PA",
+         "TTE.PA","URW.PA","VIE.PA","DG.PA","BVI.PA"]
