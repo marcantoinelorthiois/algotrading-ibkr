@@ -1,0 +1,16 @@
+                           2011-2018 cagr%  2011-2018 dd%  2019-2026 cagr%  2019-2026 dd%  bascules/an  bat_les_2
+x1.0 aucun -                           9.0          -22.5             14.6          -33.6          0.1      False
+x1.0 sma200_hebdo cash                 2.0          -30.1              5.2          -27.1          4.0      False
+x1.0 sma200_hebdo oblig                2.8          -25.7              5.5          -28.8          4.0      False
+x1.0 sma10m_mensuel cash               6.6          -18.5              7.8          -19.3          1.6      False
+x1.0 sma10m_mensuel oblig              7.5          -17.7              7.9          -20.2          1.6      False
+x1.5 aucun -                          12.0          -33.4             19.9          -46.6          0.1       True
+x1.5 sma200_hebdo cash                 3.2          -39.3              7.4          -36.6          4.0      False
+x1.5 sma200_hebdo oblig                3.9          -35.4              7.7          -38.1          4.0      False
+x1.5 sma10m_mensuel cash               9.2          -26.7             10.6          -27.3          1.6      False
+x1.5 sma10m_mensuel oblig             10.1          -26.0             10.7          -27.8          1.6      False
+x2.0 aucun -                          14.4          -43.4             24.6          -57.4          0.1       True
+x2.0 sma200_hebdo cash                 4.0          -47.8              9.2          -45.1          4.0      False
+x2.0 sma200_hebdo oblig                4.8          -44.5              9.5          -46.4          4.0      False
+x2.0 sma10m_mensuel cash              11.5          -34.5             13.2          -34.7          1.6      False
+x2.0 sma10m_mensuel oblig             12.4          -33.7             13.3          -35.1          1.6      False
